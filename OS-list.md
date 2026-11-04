@@ -16,5 +16,3 @@
 | REDOS | ![REDOS](https://redos.red-soft.ru/bitrix/templates/redos/img/dest/logo.svg) |  |
 | Alt Linux | ![Alt](https://www.basealt.ru/fileadmin/user_upload/menu-icons/logo_basealt.png) |  |
 | РОСА | ![РОСА]() |  |
-
-![alt](url)
