@@ -10,8 +10,8 @@
 | Solaris | ![Solaris](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Solaris_OS_logo.svg/330px-Solaris_OS_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail) |  |
 | OS/2 | ![OS/2](https://upload.wikimedia.org/wikipedia/commons/f/fe/Os2logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original) | Красно-синий куб |
 | BeOS | ![BeOS](https://upload.wikimedia.org/wikipedia/commons/5/51/BeOS_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original) | Пчела / стилизованное «Be» |
-| MS-DOS | ![MS-DOS](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Msdos-icon.svg/120px-Msdos-icon.svg.png) | Классический текстовый логотип |
-| AmigaOS | ![AmigaOS](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Amiga_Logo_1985.svg/120px-Amiga_Logo_1985.svg.png) | Стилизованная галочка |
-| Symbian | ![Symbian](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Symbian_logo.svg/120px-Symbian_logo.svg.png) | Стилизованная «S» |
+| MS-DOS | ![MS-DOS](https://static.wikia.nocookie.net/logopedia/images/7/71/MS-DOS_logo.svg/revision/latest?cb=20221110044819) | Классический текстовый логотип |
+| AmigaOS | ![AmigaOS](https://upload.wikimedia.org/wikipedia/commons/3/3f/Commodore-amiga-569580.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) | Стилизованная галочка |
+| Symbian | ![Symbian](http://upload.wikimedia.org/wikipedia/ru/c/c8/Symbian_OS_logo.svg) | Стилизованная «S» |
 
 ![alt](url)
