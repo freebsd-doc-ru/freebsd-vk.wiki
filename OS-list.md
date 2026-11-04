@@ -12,6 +12,9 @@
 | BeOS | ![BeOS](https://upload.wikimedia.org/wikipedia/commons/5/51/BeOS_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original) | Пчела / стилизованное «Be» |
 | MS-DOS | ![MS-DOS](https://static.wikia.nocookie.net/logopedia/images/7/71/MS-DOS_logo.svg/revision/latest?cb=20221110044819) | Классический текстовый логотип |
 | AmigaOS | ![AmigaOS](https://upload.wikimedia.org/wikipedia/commons/3/3f/Commodore-amiga-569580.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) | Стилизованная галочка |
-| Symbian | ![Symbian](http://upload.wikimedia.org/wikipedia/ru/c/c8/Symbian_OS_logo.svg) | Стилизованная «S» |
+| Astra Linux | ![Astra](https://astra.ru/proxima/img2/Proxima-logo-new.svg) |  |
+| REDOS | ![REDOS]() |  |
+| Alt Linux | ![Alt]() |  |
+| РОСА | ![РОСА]() |  |
 
 ![alt](url)
