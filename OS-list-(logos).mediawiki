@@ -2,63 +2,63 @@
 |-
 ! Группа !! Операционная система !! Логотип !! Описание логотипа !! Сайт
 |-
-| rowspan="3" | 1) BSD-системы || FreeBSD || [[Файл:FreeBSD daemon phk.png|60px]] || Демон BSD (Beastie) с вилами — классический талисман проекта, символизирующий мощь и скорость || [https://www.freebsd.org freebsd.org]
+| rowspan="3" | 1) BSD-системы || FreeBSD || [https://www.freebsd.org/gifs/daemon-phk.png Демон BSD] || Демон BSD (Beastie) с вилами — классический талисман проекта, символизирующий мощь и скорость || [https://www.freebsd.org freebsd.org]
 |-
-| **NetBSD** || — || Стилизованная буква «N» на флаге — акцент на переносимости || [https://www.netbsd.org netbsd.org]
+| NetBSD || — || Стилизованная буква «N» на флаге — акцент на переносимости || [https://www.netbsd.org netbsd.org]
 |-
-| **OpenBSD** || — || Рыба-еж Puffy — символ безопасности по умолчанию || [https://www.openbsd.org openbsd.org]
+| OpenBSD || — || Рыба-еж Puffy — символ безопасности по умолчанию || [https://www.openbsd.org openbsd.org]
 |-
-| rowspan="3" | **2) Современные коммерческие настольные ОС** || **Windows** || [[Файл:Windows logo - 2021.svg|60px]] || Современный четырёхцветный вариант (2021) || [https://www.microsoft.com/windows microsoft.com/windows]
+| rowspan="3" | 2) Современные коммерческие настольные ОС || Windows || [https://static.vecteezy.com/system/resources/previews/021/515/098/large_2x/windows-brand-symbol-logo-design-microsoft-software-illustration-free-vector.jpg Логотип Windows] || Современный четырёхцветный вариант (2021) || [https://www.microsoft.com/windows microsoft.com/windows]
 |-
-| **macOS** || [[Файл:Apple logo grey.svg|60px]] || Монохромное яблоко || [https://www.apple.com/macos apple.com/macos]
+| macOS || [https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Apple_logo_grey.svg/120px-Apple_logo_grey.svg.png Яблоко] || Монохромное яблоко || [https://www.apple.com/macos apple.com/macos]
 |-
-| **ChromeOS** || — || Стилизованный круг с цветными сегментами — ОС для ноутбуков Chromebook || [https://www.google.com/chromebook google.com/chromebook]
+| ChromeOS || — || Стилизованный круг с цветными сегментами — ОС для ноутбуков Chromebook || [https://www.google.com/chromebook google.com/chromebook]
 |-
-| rowspan="6" | **3) Linux и известные сборки** || **Linux (ядро)** || [[Файл:Tux.svg|60px]] || Пингвин Tux — официальный талисман ядра Linux || [https://www.kernel.org kernel.org]
+| rowspan="6" | 3) Linux и известные сборки || Linux (ядро) || [https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/120px-Tux.svg.png Пингвин Tux] || Пингвин Tux — официальный талисман ядра Linux || [https://www.kernel.org kernel.org]
 |-
-| **Ubuntu** || [[Файл:Logo-ubuntu cof-orange-hex.svg|60px]] || «Круг дружбы» (Circle of Friends) — три головы, держащиеся за руки || [https://ubuntu.com ubuntu.com]
+| Ubuntu || [https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Logo-ubuntu_cof-orange-hex.svg/120px-Logo-ubuntu_cof-orange-hex.svg.png Круг дружбы] || «Круг дружбы» (Circle of Friends) — три головы, держащиеся за руки || [https://ubuntu.com ubuntu.com]
 |-
-| **Debian** || — || Спираль (Swirl) — символ стабильности и открытости || [https://www.debian.org debian.org]
+| Debian || — || Спираль (Swirl) — символ стабильности и открытости || [https://www.debian.org debian.org]
 |-
-| **Linux Mint** || — || Лист мяты — дружелюбный дистрибутив для новичков || [https://linuxmint.com linuxmint.com]
+| Linux Mint || — || Лист мяты — дружелюбный дистрибутив для новичков || [https://linuxmint.com linuxmint.com]
 |-
-| **Fedora** || — || Стилизованная буква «f» в пузыре — инновационный дистрибутив от Red Hat || [https://fedoraproject.org fedoraproject.org]
+| Fedora || — || Стилизованная буква «f» в пузыре — инновационный дистрибутив от Red Hat || [https://fedoraproject.org fedoraproject.org]
 |-
-| **Arch Linux** || — || Стилизованная буква «A» — минимализм и rolling release || [https://archlinux.org archlinux.org]
+| Arch Linux || — || Стилизованная буква «A» — минимализм и rolling release || [https://archlinux.org archlinux.org]
 |-
-| rowspan="5" | **4) Мобильные ОС** || **Android** || [[Файл:Android logo 2019 (stacked).svg|60px]] || Зелёный робот (версия 2019) || [https://www.android.com android.com]
+| rowspan="5" | 4) Мобильные ОС || Android || [https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Android_logo_2019_%28stacked%29.svg/120px-Android_logo_2019_%28stacked%29.svg.png Робот (2019)] || Зелёный робот (версия 2019) || [https://www.android.com android.com]
 |-
-| **iOS** || — || Стилизованная буква/символ (зависит от версии; часто используется просто «iOS» шрифтом Apple) || [https://www.apple.com/ios apple.com/ios]
+| iOS || [https://avatars.mds.yandex.net/i?id=32d6dc1b7010132db61573496b829e34_l-5232255-images-thumbs&n=13 Логотип iOS] || Стилизованная буква/символ (зависит от версии; часто используется просто «iOS» шрифтом Apple) || [https://www.apple.com/ios apple.com/ios]
 |-
-| **HarmonyOS** || — || Стилизованная буква «H» или лепестки — ОС Huawei || [https://www.harmonyos.com harmonyos.com]
+| HarmonyOS || — || Стилизованная буква «H» или лепестки — ОС Huawei || [https://www.harmonyos.com harmonyos.com]
 |-
-| **Aurora OS** || — || Волна/росчерк — российская мобильная ОС на базе Sailfish || [https://auroraos.ru auroraos.ru]
+| Aurora OS || — || Волна/росчерк — российская мобильная ОС на базе Sailfish || [https://auroraos.ru auroraos.ru]
 |-
-| **IXIOS** || — || Российская ОС на базе Android Open Source Project для защищённых устройств || [https://ixi.ru/ixios ixi.ru/ixios]
+| IXIOS || — || Российская ОС на базе Android Open Source Project для защищённых устройств || [https://ixi.ru/ixios ixi.ru/ixios]
 |-
-| rowspan="3" | **5) Коммерческие Unix** || **Solaris** || [[Файл:Solaris OS logo.svg|60px]] || Логотип Oracle (ранее Sun Microsystems) — надпись «Solaris» || [https://www.oracle.com/solaris oracle.com/solaris]
+| rowspan="3" | 5) Коммерческие Unix || Solaris || [https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Solaris_OS_logo.svg/330px-Solaris_OS_logo.svg.png Логотип Solaris] || Логотип Oracle (ранее Sun Microsystems) — надпись «Solaris» || [https://www.oracle.com/solaris oracle.com/solaris]
 |-
-| **AIX** || — || Логотип IBM — проприетарная Unix для серверов Power || [https://www.ibm.com/aix ibm.com/aix]
+| AIX || — || Логотип IBM — проприетарная Unix для серверов Power || [https://www.ibm.com/aix ibm.com/aix]
 |-
-| **HP-UX** || — || Логотип Hewlett Packard Enterprise — Unix для серверов HP || [https://www.hpe.com hpe.com]
+| HP-UX || — || Логотип Hewlett Packard Enterprise — Unix для серверов HP || [https://www.hpe.com hpe.com]
 |-
-| rowspan="6" | **6) Были знамениты, но сейчас их нет (или почти нет)** || **OS/2** || [[Файл:Os2logo.svg|60px]] || Красно-синий куб с надписью OS/2 — совместный проект IBM и Microsoft, прекращён || —
+| rowspan="6" | 6) Были знамениты, но сейчас их нет (или почти нет) || OS/2 || [https://upload.wikimedia.org/wikipedia/commons/f/fe/Os2logo.svg Логотип OS/2] || Красно-синий куб с надписью OS/2 — совместный проект IBM и Microsoft, прекращён || —
 |-
-| **BeOS** || [[Файл:BeOS logo.svg|60px]] || Стилизованное «Be» (не пчела) — мультимедийная ОС 1990-х, идеи перешли в Haiku || —
+| BeOS || [https://upload.wikimedia.org/wikipedia/commons/5/51/BeOS_logo.svg Логотип BeOS] || Стилизованное «Be» (не пчела) — мультимедийная ОС 1990-х, идеи перешли в Haiku || —
 |-
-| **MS-DOS** || [[Файл:MS-DOS logo.svg|60px]] || Классический текстовый логотип — дисковая ОС Microsoft, основа ранних Windows || —
+| MS-DOS || [https://static.wikia.nocookie.net/logopedia/images/7/71/MS-DOS_logo.svg/revision/latest?cb=20221110044819 Логотип MS-DOS] || Классический текстовый логотип — дисковая ОС Microsoft, основа ранних Windows || —
 |-
-| **AmigaOS** || [[Файл:Commodore-amiga-569580.png|60px]] || Стилизованная галочка/«A» — ОС компьютеров Commodore Amiga, до сих пор развивается нишево || [https://www.amigaos.net amigaos.net]
+| AmigaOS || [https://upload.wikimedia.org/wikipedia/commons/3/3f/Commodore-amiga-569580.png Логотип AmigaOS] || Стилизованная галочка/«A» — ОС компьютеров Commodore Amiga, до сих пор развивается нишево || [https://www.amigaos.net amigaos.net]
 |-
-| **Windows Phone** || — || Плитки на экране — мобильная ОС Microsoft, прекращена || —
+| Windows Phone || — || Плитки на экране — мобильная ОС Microsoft, прекращена || —
 |-
-| **Symbian** || — || Стилизованная буква «S» — одна из первых массовых мобильных ОС || —
+| Symbian || — || Стилизованная буква «S» — одна из первых массовых мобильных ОС || —
 |-
-| rowspan="4" | **7) Российские ОС** || **Astra Linux** || [[Файл:ColorLogoAstra.svg|60px]] || Фирменный знак и надпись Astra — ОС на базе Debian, лидер российского рынка по рейтингу CNews 2026 || [https://astra.ru astra.ru]
+| rowspan="4" | 7) Российские ОС || Astra Linux || [https://astra.ru/colorLogoAstra.svg Логотип Astra] || Фирменный знак и надпись Astra — ОС на базе Debian, лидер российского рынка по рейтингу CNews 2026 || [https://astra.ru astra.ru]
 |-
-| **РЕД ОС** || [[Файл:Logo.svg|60px]] || Логотип «РЕД ОС» — российская ОС на базе RHEL, третье место в рейтинге CNews 2026 || [https://redos.red-soft.ru redos.red-soft.ru]
+| РЕД ОС || [https://redos.red-soft.ru/bitrix/templates/redos/img/dest/logo.svg Логотип РЕД ОС] || Логотип «РЕД ОС» — российская ОС на базе RHEL, третье место в рейтинге CNews 2026 || [https://redos.red-soft.ru redos.red-soft.ru]
 |-
-| **Альт (ALT Linux)** || [[Файл:Logo basealt.png|60px]] || Логотип «Базальт СПО» / ALT — независимый дистрибутив, второе место в рейтинге CNews 2026 || [https://www.basealt.ru basealt.ru]
+| Альт (ALT Linux) || [https://www.basealt.ru/fileadmin/user_upload/menu-icons/logo_basealt.png Логотип ALT] || Логотип «Базальт СПО» / ALT — независимый дистрибутив, второе место в рейтинге CNews 2026 || [https://www.basealt.ru basealt.ru]
 |-
-| **РОСА** || — || Логотип ROSA (стилизованная роза/надпись) — ОС на базе Mandriva, четвёртое место в рейтинге CNews 2026 (в составе «Роса Хром») || [https://www.rosa.ru rosa.ru]
+| РОСА || — || Логотип ROSA (стилизованная роза/надпись) — ОС на базе Mandriva, четвёртое место в рейтинге CNews 2026 (в составе «Роса Хром») || [https://www.rosa.ru rosa.ru]
 |}
